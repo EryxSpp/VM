@@ -70,6 +70,7 @@ website:
             href: Статьи/Два родственника-20260217/
 format:
   html:
+    lang: ru
     default-image-extension: png
     theme:
       - cosmo
