@@ -71,6 +71,7 @@ website:
 format:
   html:
     lang: ru
+    date-format: DD.MM.YYYY
     default-image-extension: png
     theme:
       - cosmo
