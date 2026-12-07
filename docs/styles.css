@@ -7,3 +7,7 @@
 }
 .centered {text-align: center;}
 figcaption {text-align: center;}
+.border {
+  padding: 10px 20px 20px 10px;
+  border-radius: 12px;
+}
